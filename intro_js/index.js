@@ -1,16 +1,50 @@
+//Funcoes
+//function e arrow function
+
+// const eAgora = a => 1
+// const somar = (a, b) =>  a + b
+
+// console.log(somar(2, 3))
+
+// const falarOi = nome => {console.log(`Oi, ${nome}`)}
+// falarOi()
+// const triplo = function(n = 5){
+//     return 3 * n
+// }
+// console.log(triplo())
+// console.log(triplo(10))
+
+// const dobro = function (n){
+//     return 2 * n
+// }
+// console.log(dobro(6))
+
+
+// function soma(a, b){
+//     return a + b
+// }
+// const resultado = soma(2, 3)
+// console.log(resultado)
+
+// function hello(nome){
+//     console.log(`Oi, ${nome}`)
+// }
+// hello('Maria')
+
+
 //colecoes
-v1 = [10, 3] //List <Object> v1 = new ArrayList <>();
-console.log(v1.lenght)
-v1[0] = 2
-console.log(v1.lenght)
-v1[1] = "abc"
-console.log(v1.lenght)
-v1[10] = "Joao"
-console.log(v1.lenght)
-console.log(v1)
-for(let i = 0; i < v1.lenght; i++){
-    console.log(v1[i])
-}
+// v1 = [10, 3] //List <Object> v1 = new ArrayList <>();
+// console.log(v1.lenght)
+// v1[0] = 2
+// console.log(v1.lenght)
+// v1[1] = "abc"
+// console.log(v1.lenght)
+// v1[10] = "Joao"
+// console.log(v1.lenght)
+// console.log(v1)
+// for(let i = 0; i < v1.lenght; i++){
+//     console.log(v1[i])
+// }
 
 
 
