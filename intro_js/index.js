@@ -1,3 +1,16 @@
+//colecoes
+v1 = [10, 3] //List <Object> v1 = new ArrayList <>();
+console.log(v1.lenght)
+v1[0] = 2
+console.log(v1.lenght)
+v1[1] = "abc"
+console.log(v1.lenght)
+v1[10] = "Joao"
+console.log(v1.lenght)
+console.log(v1)
+for(let i = 0; i < v1.lenght; i++){
+    console.log(v1[i])
+}
 
 
 
