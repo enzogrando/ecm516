@@ -1,7 +1,58 @@
+
+
+// const eAgora = () => {
+//     let cont = 1
+//     const f1 = () => console.log(cont)
+//     cont++
+//     const f2 = () => console.log(cont)
+//     cont++
+//     return {f1, f2}
+// }
+// const res = eAgora()
+// res.f1()
+// res.f2()
+
+// function f(){
+//     let nome = 'Joao'
+//     function g(){
+//         console.log(nome)
+//     }
+//     return g
+// }
+// const res = f()
+// res()
+
+// function f (funcao){
+//     funcao()
+// }
+// function g(){
+//     function outraFuncao(){
+//         console.log('Fui criada por g')
+//         return () => "A"
+//     }
+//     return outraFuncao()
+// }
+// f(1)
+// const res = g()
+// f(res)
+// console.log(res())
+
+// let umaFuncao = function(){
+//     console.log('Fui armazenada em uma variavel')
+//     return () => 'oi'
+// }
+
+// umaFuncao()
+// function f(funcao){
+//     funcao()
+//     console.log(funcao())
+// }
+// f(umaFuncao())
+
 //listas/vetores/arrays/arranjos
-const numeros = [1, 2, 3, 4]
-const res = numeros.reduce((ac, v) => ac + v)
-console.log(res)
+// const numeros = [1, 2, 3, 4]
+// const res = numeros.reduce((ac, v) => ac + v)
+// console.log(res)
 
 // const nomes = ['Ana Maria', 'Antonio', 'Rodrigo', 'Cristina', 'Alex']
 // const res = nomes.every(n => n.startsWith("A"))
