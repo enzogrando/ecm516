@@ -1,3 +1,28 @@
+//listas/vetores/arrays/arranjos
+const numeros = [1, 2, 3, 4]
+const res = numeros.reduce((ac, v) => ac + v)
+console.log(res)
+
+// const nomes = ['Ana Maria', 'Antonio', 'Rodrigo', 'Cristina', 'Alex']
+// const res = nomes.every(n => n.startsWith("A"))
+// console.log(res)
+//[A, A, R, C, A]
+// const iniciais = nomes.map(function(nome){return nome.charAt(0)})
+// console.log(iniciais)
+
+// const apenasComA = nomes.filter(nome => nome.startsWith('A'))
+// console.log(apenasComA)
+
+// v1 = []
+// console.log(v1.lenght)
+// v1[0] = 'abc'
+// console.log(v1.lenght)
+// v1[10] = 2.5
+// console.log(v1.lenght)
+// console.log(v1)
+// for(let i = 0; i < v1.lenght; i++)
+//     console.log
+
 //Funcoes
 //function e arrow function
 
