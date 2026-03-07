@@ -1,4 +1,27 @@
+//JSON: JavaScript Object Notation
+//Uma pessoa que se chama Maria, tem 21 anos e mora na Rua B , numero 50
+let pessoa = {
+    nome: 'Maria',
+    idade: 21,
+    endereçoMaria: 'Endereço maria:',
+    endereço: {
+        Rua: 'B',
+        Numero: 50
+    }
+}
 
+console.log(pessoa.nome)
+console.log(pessoa['idade'])
+console.log(pessoa.endereçoMaria)
+console.log(pessoa.endereço)
+//Uma pessoa que se chama Joao e tem 17 anos
+// let pessoa = {
+//     nome: 'Joao',
+//     idade: 17
+// }
+
+// console.log(pessoa.nome)
+// console.log(pessoa['idade'])
 
 // const eAgora = () => {
 //     let cont = 1
